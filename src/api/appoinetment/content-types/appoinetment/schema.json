@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "appoinetments",
+  "info": {
+    "singularName": "appoinetment",
+    "pluralName": "appoinetments",
+    "displayName": "Appoinetment"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "userName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "date": {
+      "type": "string"
+    },
+    "doctor": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::doctor.doctor",
+      "inversedBy": "appoinetments"
+    },
+    "time": {
+      "type": "string"
+    }
+  }
+}

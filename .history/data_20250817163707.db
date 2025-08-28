@@ -1,0 +1,107 @@
+1	sbud9iq9wjkwnmewjmybn2a3	plugin::content-manager.explorer.create	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352476732	1755352476732	1755352476732			
+2	x1ul5grbz5p9bf7cv1py17ii	plugin::content-manager.explorer.create	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352476746	1755352476746	1755352476746			
+3	ixpujfnzv34y3o9n6qh5psqv	plugin::content-manager.explorer.read	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352476757	1755352476757	1755352476757			
+4	xdz4jcxfr3uf3httbcbtjvwn	plugin::content-manager.explorer.read	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352476770	1755352476770	1755352476770			
+5	uhl5g9g1tk3l5akzjax2h72u	plugin::content-manager.explorer.update	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352476783	1755352476783	1755352476783			
+6	x49gr0yuzd66iyajv15dibka	plugin::content-manager.explorer.update	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352476835	1755352476835	1755352476836			
+7	rsqtc6wrhfajhy8yep25m0l0	plugin::content-manager.explorer.delete	{}	api::category.category	{}	[]	1755352476857	1755352476857	1755352476857			
+8	hclodivmc3hl77jryb1y7kwj	plugin::content-manager.explorer.delete	{}	api::doctor.doctor	{}	[]	1755352476877	1755352476877	1755352476878			
+9	jtrgzh91yhgms3ttx29k5ie9	plugin::content-manager.explorer.publish	{}	api::category.category	{}	[]	1755352476897	1755352476897	1755352476898			
+10	e9bh24hway893usg112cl3gi	plugin::content-manager.explorer.publish	{}	api::doctor.doctor	{}	[]	1755352476916	1755352476916	1755352476916			
+11	gv6mlw948msswlwf4yc1hrqq	plugin::upload.read	{}		{}	[]	1755352476930	1755352476930	1755352476930			
+12	sunoyhj7oi4hahvxr3lsr77x	plugin::upload.configure-view	{}		{}	[]	1755352476946	1755352476946	1755352476946			
+13	bumij5jcxcrsc09l0pxh0w4k	plugin::upload.assets.create	{}		{}	[]	1755352476961	1755352476961	1755352476961			
+14	c402rlevk9qltjyznltezibh	plugin::upload.assets.update	{}		{}	[]	1755352476976	1755352476976	1755352476977			
+15	swsoxga0pztwrl567uhq241f	plugin::upload.assets.download	{}		{}	[]	1755352476991	1755352476991	1755352476991			
+16	h59uq5p7tcchz36qinnbt1z1	plugin::upload.assets.copy-link	{}		{}	[]	1755352477004	1755352477004	1755352477004			
+17	seib6ncqsvzd1wl9awj7rt30	plugin::content-manager.explorer.create	{}	api::category.category	{"fields":["name","icon","doctors"]}	["admin::is-creator"]	1755352477019	1755352477019	1755352477019			
+18	cmc62fxs4tpbui161n4ysfgb	plugin::content-manager.explorer.create	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	["admin::is-creator"]	1755352477032	1755352477032	1755352477032			
+19	hvh0uhwz829cs6h9po861f53	plugin::content-manager.explorer.read	{}	api::category.category	{"fields":["name","icon","doctors"]}	["admin::is-creator"]	1755352477044	1755352477044	1755352477045			
+20	lmry3c923tq5atb8grz1pvnt	plugin::content-manager.explorer.read	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	["admin::is-creator"]	1755352477056	1755352477056	1755352477056			
+21	rbch3rdjzvuizszj9nz2jwbq	plugin::content-manager.explorer.update	{}	api::category.category	{"fields":["name","icon","doctors"]}	["admin::is-creator"]	1755352477071	1755352477071	1755352477071			
+22	shfj6ax67mqmml4nu7g21fh2	plugin::content-manager.explorer.update	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	["admin::is-creator"]	1755352477085	1755352477085	1755352477085			
+23	zjp49fq75s91delc1hyei8wp	plugin::content-manager.explorer.delete	{}	api::category.category	{}	["admin::is-creator"]	1755352477097	1755352477097	1755352477097			
+24	czo42u5iaiqrmnq0xaeeq1e4	plugin::content-manager.explorer.delete	{}	api::doctor.doctor	{}	["admin::is-creator"]	1755352477110	1755352477110	1755352477110			
+25	o2mv8uk4nzgr290285glizoo	plugin::upload.read	{}		{}	["admin::is-creator"]	1755352477120	1755352477120	1755352477121			
+26	wg280cnzi565khhtsas72s4x	plugin::upload.configure-view	{}		{}	[]	1755352477131	1755352477131	1755352477131			
+27	o5vblusxbk5sq1k5ilglhtvo	plugin::upload.assets.create	{}		{}	[]	1755352477143	1755352477143	1755352477143			
+28	ji3m34vbfruklztnm0w7paow	plugin::upload.assets.update	{}		{}	["admin::is-creator"]	1755352477156	1755352477156	1755352477156			
+29	e1v7gaf2q0upj60mbwnp9crn	plugin::upload.assets.download	{}		{}	[]	1755352477168	1755352477168	1755352477168			
+30	c613gsbc1tg2zdcrq6l06ei1	plugin::upload.assets.copy-link	{}		{}	[]	1755352477179	1755352477179	1755352477180			
+31	hd8gdd0mpwgarion3l81zdlg	plugin::content-manager.explorer.create	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352477213	1755352477213	1755352477213			
+32	nsr8z4y6fsowfziigw76ky7q	plugin::content-manager.explorer.create	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352477242	1755352477242	1755352477243			
+33	fickukfuzxldr1cbivymqwr8	plugin::content-manager.explorer.create	{}	plugin::users-permissions.user	{"fields":["username","email","provider","password","resetPasswordToken","confirmationToken","confirmed","blocked","role"]}	[]	1755352477274	1755352477274	1755352477275			
+34	fryt126hablipqgeqb9rucp4	plugin::content-manager.explorer.read	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352477336	1755352477336	1755352477336			
+35	jmft5ltns1m9d685kprxwxjj	plugin::content-manager.explorer.read	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352477353	1755352477353	1755352477353			
+36	lcv6p2hznregexuvcydabbw0	plugin::content-manager.explorer.read	{}	plugin::users-permissions.user	{"fields":["username","email","provider","password","resetPasswordToken","confirmationToken","confirmed","blocked","role"]}	[]	1755352477370	1755352477370	1755352477370			
+37	itlw8xdpcnk17smaj8015ynd	plugin::content-manager.explorer.update	{}	api::category.category	{"fields":["name","icon","doctors"]}	[]	1755352477387	1755352477387	1755352477387			
+38	uusmijnm7zfwwn8xjcq2st3o	plugin::content-manager.explorer.update	{}	api::doctor.doctor	{"fields":["category","about","name","phone","address","image","years_of_experience"]}	[]	1755352477405	1755352477405	1755352477406			
+39	lo4k11u7cxsnlg0d686u95g8	plugin::content-manager.explorer.update	{}	plugin::users-permissions.user	{"fields":["username","email","provider","password","resetPasswordToken","confirmationToken","confirmed","blocked","role"]}	[]	1755352477423	1755352477423	1755352477423			
+40	t4rleolj7e9g6y90sawca3ub	plugin::content-manager.explorer.delete	{}	api::category.category	{}	[]	1755352477439	1755352477439	1755352477439			
+41	fham0h2amuywzrc61xelwllk	plugin::content-manager.explorer.delete	{}	api::doctor.doctor	{}	[]	1755352477456	1755352477456	1755352477456			
+42	x2t6uh4rau5avifdq5wgepmb	plugin::content-manager.explorer.delete	{}	plugin::users-permissions.user	{}	[]	1755352477473	1755352477473	1755352477473			
+43	ukwink8kkuuf5jhpvb14pyhf	plugin::content-manager.explorer.publish	{}	api::category.category	{}	[]	1755352477490	1755352477490	1755352477490			
+44	igm604o1xishbhcypud9h3sy	plugin::content-manager.explorer.publish	{}	api::doctor.doctor	{}	[]	1755352477506	1755352477506	1755352477506			
+45	r7knpqr4m9i257c8g3k1vpi8	plugin::content-manager.explorer.publish	{}	plugin::users-permissions.user	{}	[]	1755352477523	1755352477523	1755352477523			
+46	huu120nhnfl7p93kpc1avmi0	plugin::content-releases.read	{}		{}	[]	1755352477536	1755352477536	1755352477537			
+47	d3l8btft9eyc48yd9dn7n849	plugin::content-releases.create	{}		{}	[]	1755352477549	1755352477549	1755352477549			
+48	q6fxzfd21l5rk5xevcyde4yx	plugin::content-releases.update	{}		{}	[]	1755352477560	1755352477560	1755352477560			
+49	cm6fgltqzyyivundldulwa0d	plugin::content-releases.delete	{}		{}	[]	1755352477571	1755352477571	1755352477571			
+50	kybr4fuyf0m124e3ubkka9ym	plugin::content-releases.publish	{}		{}	[]	1755352477582	1755352477582	1755352477582			
+51	hke3zc6llldpa6yx1tugkuvo	plugin::content-releases.delete-action	{}		{}	[]	1755352477593	1755352477593	1755352477594			
+52	zlu857byewsawspv6yv9qdo6	plugin::content-releases.create-action	{}		{}	[]	1755352477609	1755352477609	1755352477609			
+53	q8e6z9egnx5scykstit9jzjo	plugin::content-releases.settings.read	{}		{}	[]	1755352477621	1755352477621	1755352477621			
+54	rlgwdrdae4rarg2wtjfgxfby	plugin::content-releases.settings.update	{}		{}	[]	1755352477633	1755352477633	1755352477633			
+55	yt6i20g0bs4myrj198u3k0i0	plugin::content-manager.single-types.configure-view	{}		{}	[]	1755352477645	1755352477645	1755352477645			
+56	h1sdfyjtwy17f8expn26hpm7	plugin::content-manager.collection-types.configure-view	{}		{}	[]	1755352477657	1755352477657	1755352477657			
+57	walxh1kkq05tncmazbv3crva	plugin::content-manager.components.configure-layout	{}		{}	[]	1755352477669	1755352477669	1755352477669			
+58	bmi54e6ea50ealnj8sepx6w0	plugin::content-type-builder.read	{}		{}	[]	1755352477684	1755352477684	1755352477684			
+59	kqroguzxrlfzkycv132be1rc	plugin::email.settings.read	{}		{}	[]	1755352477695	1755352477695	1755352477696			
+60	dzmi7tdcn0nuzx2hok4uj0ea	plugin::upload.read	{}		{}	[]	1755352477707	1755352477707	1755352477708			
+61	evmoq5wjkyphy0atmqy7oyx5	plugin::upload.assets.create	{}		{}	[]	1755352477719	1755352477719	1755352477719			
+62	njk9tk4x6a7o0jgj8p88b46i	plugin::upload.assets.update	{}		{}	[]	1755352477730	1755352477730	1755352477730			
+63	ds9vun2w9em1r6e448m0kt2y	plugin::upload.assets.download	{}		{}	[]	1755352477742	1755352477742	1755352477742			
+64	rtpxtyyfrpmshx2cot6pzp6y	plugin::upload.assets.copy-link	{}		{}	[]	1755352477754	1755352477754	1755352477754			
+65	yz5pyupiwhxkrtfmsvz5iolq	plugin::upload.configure-view	{}		{}	[]	1755352477767	1755352477767	1755352477767			
+66	a7iua4r3lml64j7dorb10fsg	plugin::upload.settings.read	{}		{}	[]	1755352477778	1755352477778	1755352477779			
+67	ld3lddnda43bnj58h258aper	plugin::i18n.locale.create	{}		{}	[]	1755352477820	1755352477820	1755352477820			
+68	ktzib4745ku58x9b8y4qu9co	plugin::i18n.locale.read	{}		{}	[]	1755352477841	1755352477841	1755352477841			
+69	eyknxvo0nz2sxzfp384532n1	plugin::i18n.locale.update	{}		{}	[]	1755352477858	1755352477858	1755352477859			
+70	d18zuy43qyyamh21ew57h02d	plugin::i18n.locale.delete	{}		{}	[]	1755352477881	1755352477881	1755352477881			
+71	q4z0evlthbawhqy19u79rxi0	plugin::users-permissions.roles.create	{}		{}	[]	1755352477901	1755352477901	1755352477902			
+72	bc8o6edis732gur26kc16m2d	plugin::users-permissions.roles.read	{}		{}	[]	1755352477921	1755352477921	1755352477922			
+73	mre6k26z8axe51xkqrbzoirg	plugin::users-permissions.roles.update	{}		{}	[]	1755352477941	1755352477941	1755352477941			
+74	p34wkprdx3mp342a6ibpem6s	plugin::users-permissions.roles.delete	{}		{}	[]	1755352477961	1755352477961	1755352477961			
+75	y6t8z1ck35t6h0ugclrllnes	plugin::users-permissions.providers.read	{}		{}	[]	1755352477981	1755352477981	1755352477981			
+76	czc762jvq67g9w5vpujji000	plugin::users-permissions.providers.update	{}		{}	[]	1755352478001	1755352478001	1755352478002			
+77	tzh585s3j4n2jofvwx1kampp	plugin::users-permissions.email-templates.read	{}		{}	[]	1755352478020	1755352478020	1755352478021			
+78	tygduufj84ljc1q33zq29wer	plugin::users-permissions.email-templates.update	{}		{}	[]	1755352478038	1755352478038	1755352478039			
+79	k2wiawb0uofdfyb7gw9drjnq	plugin::users-permissions.advanced-settings.read	{}		{}	[]	1755352478059	1755352478059	1755352478059			
+80	bgvxl0kmf3uggcgvpnj9np4y	plugin::users-permissions.advanced-settings.update	{}		{}	[]	1755352478078	1755352478078	1755352478079			
+81	l0mywxhczdmfe9b4qccomupl	admin::marketplace.read	{}		{}	[]	1755352478098	1755352478098	1755352478098			
+82	dpenkazjusdsypxha0jspm6y	admin::webhooks.create	{}		{}	[]	1755352478118	1755352478118	1755352478118			
+83	betcrpc3v7gij4eesrjhvdjp	admin::webhooks.read	{}		{}	[]	1755352478136	1755352478136	1755352478137			
+84	nfafseiiqj178gemgsl50rs0	admin::webhooks.update	{}		{}	[]	1755352478156	1755352478156	1755352478156			
+85	udaarrfzsuafhb5eqnsqgdyf	admin::webhooks.delete	{}		{}	[]	1755352478176	1755352478176	1755352478176			
+86	ngtfxe5x2wis1f4x0s0tlvns	admin::users.create	{}		{}	[]	1755352478195	1755352478195	1755352478195			
+87	nprghb425lnh6t68prcnlzq1	admin::users.read	{}		{}	[]	1755352478213	1755352478213	1755352478213			
+88	d0qgr0bbym7b77ozlrbt1cau	admin::users.update	{}		{}	[]	1755352478229	1755352478229	1755352478229			
+89	ew4irmlial1v2la8qxtu597w	admin::users.delete	{}		{}	[]	1755352478245	1755352478245	1755352478245			
+90	u0nnwl2h34fx9x6hfoay753r	admin::roles.create	{}		{}	[]	1755352478262	1755352478262	1755352478262			
+91	tmdb2xgeg7hvlnf9lyttztpd	admin::roles.read	{}		{}	[]	1755352478278	1755352478278	1755352478278			
+92	qbu0a36afmxo6fcmp4bkaool	admin::roles.update	{}		{}	[]	1755352478337	1755352478337	1755352478338			
+93	v3wbteffe3g8fathvynbisqk	admin::roles.delete	{}		{}	[]	1755352478367	1755352478367	1755352478367			
+94	ydeaybcs36a2hpupvywa4nb3	admin::api-tokens.access	{}		{}	[]	1755352478398	1755352478398	1755352478398			
+95	z241vqa2yg2rxcr6nuxt5c8u	admin::api-tokens.create	{}		{}	[]	1755352478429	1755352478429	1755352478430			
+96	sni8jskr8risn4kmuaznq46a	admin::api-tokens.read	{}		{}	[]	1755352478461	1755352478461	1755352478462			
+97	h8flqvhrc3o0jgi3k2jc53aa	admin::api-tokens.update	{}		{}	[]	1755352478491	1755352478491	1755352478492			
+98	zev5ixq78xe2usml75khhz2y	admin::api-tokens.regenerate	{}		{}	[]	1755352478522	1755352478522	1755352478523			
+99	dvg2poxplf4jbpfw9ms6nvoc	admin::api-tokens.delete	{}		{}	[]	1755352478552	1755352478552	1755352478552			
+100	wudmas5sqky25uuxfscrc9ax	admin::project-settings.update	{}		{}	[]	1755352478583	1755352478583	1755352478583			
+101	qozn97e443obo7zl2khrfz7q	admin::project-settings.read	{}		{}	[]	1755352478612	1755352478612	1755352478613			
+102	cn0ojo04y2g7i61dsfpww4e2	admin::transfer.tokens.access	{}		{}	[]	1755352478643	1755352478643	1755352478643			
+103	fvomoyuwe1njrmuf3iq94bkk	admin::transfer.tokens.create	{}		{}	[]	1755352478673	1755352478673	1755352478673			
+104	shq16gz6g1edgc382f5fwjv4	admin::transfer.tokens.read	{}		{}	[]	1755352478703	1755352478703	1755352478703			
+105	q7psz5jcjufpwp17utu71kyy	admin::transfer.tokens.update	{}		{}	[]	1755352478721	1755352478721	1755352478721			
+106	wdo2oak19kr3o8a9uflaxpgg	admin::transfer.tokens.regenerate	{}		{}	[]	1755352478737	1755352478737	1755352478737			
+107	hm42vll2gsdqjtg5hxgn3evq	admin::transfer.tokens.delete	{}		{}	[]	1755352478751	1755352478751	1755352478751			
